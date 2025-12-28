@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* LIGHT MODE */
+body {
+  background: linear-gradient(135deg, #c7d2fe, #e0e7ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.4s ease;
+}
+
+body.dark {
+  background: linear-gradient(135deg, #020617, #020617);
+}
+
+/* APP */
+.app-container {
+  background: white;
+  width: 420px;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.6s ease;
+}
+
+body.dark .app-container {
+  background: #020617;
+  color: white;
+}
+
+/* TITLE */
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #6366f1;
+  animation: fadeIn 0.6s ease;
+  animation-delay: 0.2s;
+  animation-fill-mode: backwards;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* BUTTON MODE */
+.mode-btn {
+  background: #6366f1;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.mode-btn:hover {
+  background: #4f46e5;
+}
+
+/* ADD TODO */
+.add-todo {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.add-todo input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #c7d2fe;
+}
+
+.add-todo button {
+  background: #22c55e;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* LIST */
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ITEM */
+.todo-item {
+  background: #eef2ff;
+  padding: 12px;
+  border-radius: 12px;
+  border-left: 5px solid #6366f1;
+  animation: slideUp 0.4s ease;
+}
+
+body.dark .todo-item {
+  background: #020617;
+  border-left: 5px solid #22c55e;
+}
+
+/* ACTIONS */
+.todo-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.todo-actions button {
+  flex: 1;
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.edit {
+  background: #facc15;
+  border-radius:10px;
+  padding:8px;
+  margin:10px;
+}
+
+.save {
+  background: #22c55e;
+  color: rgb(24, 20, 20);
+  border-radius:10px;
+  padding:8px;
+  margin:10px;
+
+}
+
+.delete {
+  background: #ef4444;
+  color: white;
+  border-radius:10px;
+  padding:8px;
+  margin:10px;
+
+
+}
+
+/* STATS */
+.todo-stats {
+  margin-top: 20px;
+  background: #e0e7ff;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+body.dark .todo-stats {
+  background: #020617;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
